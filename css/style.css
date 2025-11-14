@@ -1,0 +1,227 @@
+:root {
+  --accent: #2f8f4f;
+  --dark: #222;
+  --muted: #666;
+  --max-width: 1000px;
+  --bg: #f4f5f6;}
+
+* {box-sizing: border-box;}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: var(--dark);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: var(--accent);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 12px;
+}
+
+.main-nav .nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: 4px;
+}
+
+.main-nav .nav-link:hover,
+.main-nav .nav-link.active {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+.hero h1 {
+  margin: 8px 0 4px 0;
+  font-size: 26px;
+}
+
+.subtitle {
+  margin-top: 0;
+  color: var(--muted);
+  font-weight: normal;
+}
+
+.titelbild {
+  width: 100%;
+  max-width: 900px;
+  display: block;
+  margin: 16px auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Alle Bilder außer das Titelbild */
+img:not(.titelbild) {
+  display: block;
+  max-width: 50%;
+  height: auto;
+  margin: 16px auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+.lead {
+  font-size: 1.05rem;
+  color: #2b2b2b;
+}
+
+article {
+  background: white;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+ul, ol {
+  margin-left: 1.1rem;
+}
+a {
+  color: var(--accent);
+}
+
+/* Kalorienrechner */
+.calc {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 520px;
+}
+
+.calc input,
+.calc select {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.calc button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.calc button:hover {
+  opacity: 0.95;
+}
+
+.result {
+  font-weight: bold;
+  margin-top: 6px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 520px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.form-actions button {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.form-actions button[type="submit"] {
+  background: var(--accent);
+  color: white;
+}
+
+.form-actions button[type="reset"] {
+  background: #eee;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 14px;
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+img[alt="Kühe"],
+img[alt="Silberdistel"],
+img[alt="Steinbock"] {
+  display: block;
+  max-width: 50%;
+  height: auto;
+  margin: 16px auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+@media (max-width: 720px) {
+  .site-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+  }
+
+  .hero h1 {
+    font-size: 20px;
+  }
+
+  article {
+    padding: 14px;
+  }
+
+  img:not(.titelbild),
+  img[alt="Kühe"],
+  img[alt="Silberdistel"],
+  img[alt="Steinbock"] {
+    max-width: 80%;
+  }
+}

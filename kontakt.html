@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kontakt - Pilatus-Abenteuer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><a href="index.html">Pilatus-Abenteuer</a></div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Startseite</a>
+      <a href="ausrüstung.html" class="nav-link">Ausrüstung</a>
+      <a href="tiere_pflanzen.html" class="nav-link">Tiere &amp; Pflanzen</a>
+      <a href="kontakt.html" class="nav-link">Kontakt</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <article>
+      <h2>Kontakt</h2>
+      <p>Wenn du Fragen hast, schreibe uns kurz.</p>
+
+      <form id="contactForm">
+        <label>Dein Name:<br>
+          <input type="text" id="cfName" required>
+        </label>
+        <label>Deine E-Mail:<br>
+          <input type="email" id="cfEmail" required>
+        </label>
+        <label>Nachricht:<br>
+          <textarea id="cfMessage" rows="5" required></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit">Absenden</button>
+          <button type="reset">Zurücksetzen</button>
+        </div>
+      </form>
+
+      <div id="submitResult" class="submit-result" aria-live="polite"></div>
+
+      <p>Zurück zur <a href="index.html">Startseite</a>.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Pilatus-Abenteuer</p>
+  </footer>
+</body>
+</html>
